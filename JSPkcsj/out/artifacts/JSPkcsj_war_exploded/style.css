@@ -1,0 +1,1021 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* 标题样式 */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    font-weight: 300;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #34495e;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: #2c3e50;
+    margin: 20px 0 15px 0;
+    font-size: 1.3em;
+}
+
+/* 导航菜单样式 */
+.nav-menu {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.nav-menu a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px 24px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-menu a:hover {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    transform: translateY(-2px);
+}
+
+.nav-menu a:last-child {
+    border-right: none;
+}
+
+.nav-menu span {
+    float: right;
+    color: #ecf0f1;
+    padding: 16px 24px;
+    font-size: 0.9em;
+}
+
+/* 统计卡片样式 */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+    justify-content: center;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    flex: 1;
+    min-width: 200px;
+    max-width: 280px;
+    text-align: center;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcf7f, #4d96ff);
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.stat-card h3 {
+    color: white;
+    margin: 0 0 15px 0;
+    font-size: 1.1em;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.stat-card p {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 表格样式 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 16px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1em;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #ecf0f1;
+    color: #2c3e50;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #e8f4fc;
+    transform: scale(1.01);
+    transition: all 0.2s ease;
+}
+
+/* 表单样式 */
+.form-group {
+    margin: 15px 0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    /*margin: 8px 5px;*/
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    min-height: 44px;
+    justify-content: center;
+}
+
+/* 特殊按钮的颜色覆盖 */
+.add-link {
+    background: linear-gradient(135deg, #27ae60, #219955) !important;
+}
+
+/* 导出Excel按钮的特殊颜色 */
+.action-buttons .btn:last-child {
+    background: linear-gradient(135deg, #e67e22, #d35400) !important;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+
+/* 登录页面特殊样式 */
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    margin-bottom: 30px;
+}
+
+/* 错误消息样式 */
+.error {
+    color: #e74c3c;
+    background: #ffeaea;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 4px solid #e74c3c;
+    margin: 15px 0;
+}
+
+.success {
+    color: #27ae60;
+    background: #eafaf1;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 4px solid #27ae60;
+    margin: 15px 0;
+}
+
+/* 链接样式 */
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* 操作按钮样式 */
+.action-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9em;
+    margin: 2px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.edit-btn {
+    background: #f39c12;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #e67e22;
+    text-decoration: none;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+    text-decoration: none;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .nav-menu a {
+        float: none;
+        display: block;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .stat-card {
+        min-width: 100%;
+    }
+
+    table {
+        font-size: 0.9em;
+    }
+
+    th, td {
+        padding: 10px 8px;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.stat-card {
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* 仪表板特殊样式 */
+.dashboard {
+    text-align: center;
+}
+
+.dashboard h2 {
+    border: none;
+    color: #2c3e50;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+/* 表单布局 */
+form table {
+    width: auto;
+    background: transparent;
+    box-shadow: none;
+}
+
+form table td {
+    border: none;
+    padding: 8px 12px;
+}
+
+form table tr:hover {
+    background: transparent;
+    transform: none;
+}
+
+/* 单选按钮和复选框样式 */
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.2);
+}
+
+/* 搜索和操作按钮容器 */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* 分页样式 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 5px;
+}
+
+.pagination a {
+    padding: 10px 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #3498db;
+    transition: all 0.3s ease;
+}
+
+.pagination a:hover {
+    background: #3498db;
+    color: white;
+}
+
+.pagination .current {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+/* 统计图表容器 */
+.chart-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+/* 表单组样式 */
+.form-group {
+    margin: 20px 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* 成功/错误消息动画 */
+.error, .success {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 加载动画 */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Font Awesome CDN */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+/* 图标样式 */
+.icon {
+    margin-right: 8px;
+}
+
+/* 表格操作列样式 */
+.action-links a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+}
+
+.edit-link {
+    background: #3498db;
+    color: white;
+}
+
+.edit-link:hover {
+    background: #2980b9;
+    text-decoration: none;
+}
+
+.delete-link {
+    background: #e74c3c;
+    color: white;
+}
+
+.delete-link:hover {
+    background: #c0392b;
+    text-decoration: none;
+}
+
+.add-link {
+    background: #27ae60;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.add-link:hover {
+    background: #219955;
+    text-decoration: none;
+}
+
+/* 搜索框容器 */
+.search-container {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* 减小阴影 */
+    margin: 15px 0;
+}
+
+/* 表单美化 */
+.form-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+/* 页面标题带图标 */
+.page-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.page-title i {
+    color: #3498db;
+    font-size: 1.2em;
+}
+
+/* 统计卡片图标 */
+.stat-card i {
+    font-size: 2em;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+/* 导航菜单图标 */
+.nav-menu a i {
+    margin-right: 8px;
+    width: 20px;
+    text-align: center;
+}
+
+/* 按钮图标 */
+.btn i {
+    margin-right: 8px;
+}
+
+/* 分页样式 */
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.pagination-info {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.pagination-links {
+    display: flex;
+    gap: 5px;
+}
+
+.page-link {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #007bff;
+    background: white;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.page-link:hover {
+    background: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.page-link.current {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.page-link i {
+    font-size: 12px;
+}
+
+/* 表单控件样式 */
+.form-control {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.form-select {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+/* 表单操作区域 */
+.form-actions {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ecf0f1;
+}
+
+/* 验证反馈 */
+.invalid-feedback {
+    color: #e74c3c;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+}
+
+/* 表格占位符 */
+.no-data-placeholder {
+    text-align: center;
+    padding: 40px;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+/* 分页状态 */
+.current-page {
+    background: #3498db;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.disabled {
+    color: #bdc3c7;
+    padding: 8px 12px;
+    cursor: not-allowed;
+}
+
+/* 成绩样式 */
+.score-pass {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.score-fail {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* 表格容器 */
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 20px 0;
+    overflow-x: auto;
+}
+/* ===== 统一分页样式 ===== */
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.pagination-info {
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pagination-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.pagination-btn:hover {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.pagination-btn.current {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.2);
+}
+
+.pagination-btn.disabled {
+    background: #f8f9fa;
+    color: #6c757d;
+    border-color: #dee2e6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.pagination-btn.disabled:hover {
+    background: #f8f9fa;
+    color: #6c757d;
+    border-color: #dee2e6;
+    transform: none;
+    box-shadow: none;
+}
+
+.pagination-ellipsis {
+    padding: 10px 8px;
+    color: #6c757d;
+    font-weight: bold;
+}
+
+.page-jump {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 15px;
+}
+
+.page-jump form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 分页专用的数字输入框样式 - 与其他输入框分离 */
+.page-jump input[type="number"] {
+    width: 70px !important;
+    max-width: 80px !important;
+    padding: 8px 12px !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 6px !important;
+    text-align: center !important;
+    font-size: 14px !important;
+    background: white !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.3s ease !important;
+    margin: 0 !important;
+}
+
+.page-jump input[type="number"]:focus {
+    outline: none !important;
+    border-color: #007bff !important;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1) !important;
+    transform: translateY(-1px) !important;
+}
+/* 优化跳转按钮样式 */
+.page-jump .jump-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 16px !important;
+    background: linear-gradient(135deg, #28a745, #20c997) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3) !important;
+    white-space: nowrap !important;
+}
+
+.page-jump .jump-btn:hover {
+    background: linear-gradient(135deg, #218838, #1e9e8a) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4) !important;
+}
+
+.page-jump .jump-btn:active {
+    transform: translateY(0) !important;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .pagination-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pagination-controls {
+        justify-content: center;
+    }
+
+    .page-jump {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .page-jump form {
+        flex-direction: row;
+        gap: 8px;
+    }
+
+    .page-jump input[type="number"] {
+        width: 60px !important;
+        max-width: 60px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-jump form {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .page-jump input[type="number"] {
+        width: 50px !important;
+        max-width: 50px !important;
+    }
+}
+
+.search-form-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.search-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.search-input-container {
+    position: relative;
+    flex: 1;
+    min-width: 280px; /* 修改这里：从300px改为280px */
+    max-width: 380px; /* 修改这里：从500px改为380px */
+}
+
+.search-input-container .fa-search {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7f8c8d;
+    z-index: 1;
+}
+
+.search-input-container input[type="text"] {
+    padding-left: 40px;
+    width: 100%;
+    height: 44px;
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.search-input-container input[type="text"]:focus {
+    outline: none;
+    border-color: #3498db;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.search-container .btn {
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 0 15px !important;
+    min-width: auto;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    .search-form-row {
+        flex-wrap: nowrap;
+    }
+
+    .search-input-container {
+        min-width: 200px;
+        max-width: 400px;
+    }
+
+    .search-container .btn {
+        min-width: 80px;
+        padding: 8px 12px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 600px) {
+    .search-form-row {
+        flex-wrap: wrap;
+    }
+
+    .search-input-container {
+        min-width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .search-buttons {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .search-container .btn {
+        flex: 1;
+    }
+}
